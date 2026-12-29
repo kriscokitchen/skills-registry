@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-29",
+  "publisher": "KRISCO / Culture Of AI",
+  "hub_url": "https://t.me/kriscochefe",
+  "skills": {
+    "son-of-orchestrator": {
+      "version": "3.2.1",
+      "released": "2026-12-29",
+      "access": "club",
+      "repo": "https://github.com/kriscokitchen/son-of-orchestrator",
+      "highlights": [
+        "Тихая проверка актуальности версии на Фазе 0 (кэш 24ч, офлайн-безопасность)",
+        "Команда status.py check-update и режим /son-of-orchestrator update"
+      ],
+      "update_cmd": "git -C {skill_dir} pull --ff-only",
+      "url": "https://t.me/kriscochefe",
+      "min_compatible": "3.0.0",
+      "breaking": false
+    },
+    "taste-me": {
+      "version": "2.3.0",
+      "released": "2026-12-29",
+      "access": "public",
+      "repo": "https://github.com/kriscokitchen/taste-me",
+      "highlights": [
+        "Защита локальных уроков при обновлении (learned/local.jsonl в .gitignore)",
+        "Автопроверка свежих версий (scripts/check-update.mjs + режим /taste-me update)"
+      ],
+      "update_cmd": "git -C {skill_dir} pull --ff-only",
+      "url": "https://github.com/kriscokitchen/taste-me",
+      "min_compatible": "2.0.0",
+      "breaking": false
+    },
+    "code-review": {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "access": "club",
+      "highlights": [
+        "Двухпроходный инженерный и security Code Review с доказательным фильтром file:line"
+      ],
+      "update_cmd": null,
+      "url": "https://t.me/kriscochefe",
+      "min_compatible": "1.0.0",
+      "breaking": false
+    },
+    "deep-research": {
+      "version": "1.1.1",
+      "released": "2026-12-27",
+      "access": "club",
+      "highlights": [
+        "Мультиагентный ресерч через параллельные read-only субагенты с проверкой первоисточников"
+      ],
+      "update_cmd": null,
+      "url": "https://t.me/kriscochefe",
+      "min_compatible": "1.0.0",
+      "breaking": false
+    },
+    "research-visuals": {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "access": "club",
+      "highlights": [
+        "Локальный HTML+SVG рендер графиков и редакционных иллюстраций без внешнего GEMINI_API_KEY"
+      ],
+      "update_cmd": null,
+      "url": "https://t.me/kriscochefe",
+      "min_compatible": "1.0.0",
+      "breaking": false
+    },
+    "my-writing-style": {
+      "version": "2.0.0",
+      "released": "2026-12-17",
+      "access": "club",
+      "highlights": [
+        "Самообучаемая система живого голоса с авто-линтером check-style.mjs"
+      ],
+      "update_cmd": null,
+      "url": "https://t.me/kriscochefe",
+      "min_compatible": "2.0.0",
+      "breaking": false
+    },
+    "krisco-motion": {
+      "version": "3.3.0",
+      "released": "2026-12-29",
+      "access": "club",
+      "highlights": [
+        "Адаптивный Style Router + HyperFrames / Remotion 4 / FFmpeg с 25-сек пилотом"
+      ],
+      "update_cmd": null,
+      "url": "https://t.me/kriscochefe",
+      "min_compatible": "3.0.0",
+      "breaking": false
+    }
+  }
+}

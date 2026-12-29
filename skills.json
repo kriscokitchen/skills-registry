@@ -7,14 +7,15 @@
     "son-of-orchestrator": {
       "version": "3.2.1",
       "released": "2026-12-29",
-      "access": "club",
+      "access": "public",
       "repo": "https://github.com/kriscokitchen/son-of-orchestrator",
       "highlights": [
         "Тихая проверка актуальности версии на Фазе 0 (кэш 24ч, офлайн-безопасность)",
         "Команда status.py check-update и режим /son-of-orchestrator update"
       ],
-      "update_cmd": "git -C {skill_dir} pull --ff-only",
-      "url": "https://t.me/kriscochefe",
+      "update_cmd": "curl -fsSL https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.sh | sh",
+      "update_cmd_win": "irm https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.ps1 | iex",
+      "url": "https://github.com/kriscokitchen/son-of-orchestrator",
       "min_compatible": "3.0.0",
       "breaking": false
     },
@@ -35,36 +36,42 @@
     "code-review": {
       "version": "1.0.0",
       "released": "2026-12-16",
-      "access": "club",
+      "access": "public",
+      "repo": "https://github.com/kriscokitchen/son-of-orchestrator",
       "highlights": [
         "Двухпроходный инженерный и security Code Review с доказательным фильтром file:line"
       ],
-      "update_cmd": null,
-      "url": "https://t.me/kriscochefe",
+      "update_cmd": "curl -fsSL https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.sh | sh",
+      "update_cmd_win": "irm https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.ps1 | iex",
+      "url": "https://github.com/kriscokitchen/son-of-orchestrator",
       "min_compatible": "1.0.0",
       "breaking": false
     },
     "deep-research": {
       "version": "1.1.1",
       "released": "2026-12-27",
-      "access": "club",
+      "access": "public",
+      "repo": "https://github.com/kriscokitchen/son-of-orchestrator",
       "highlights": [
         "Мультиагентный ресерч через параллельные read-only субагенты с проверкой первоисточников"
       ],
-      "update_cmd": null,
-      "url": "https://t.me/kriscochefe",
+      "update_cmd": "curl -fsSL https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.sh | sh",
+      "update_cmd_win": "irm https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.ps1 | iex",
+      "url": "https://github.com/kriscokitchen/son-of-orchestrator",
       "min_compatible": "1.0.0",
       "breaking": false
     },
     "research-visuals": {
       "version": "1.1.0",
       "released": "2026-12-27",
-      "access": "club",
+      "access": "public",
+      "repo": "https://github.com/kriscokitchen/son-of-orchestrator",
       "highlights": [
         "Локальный HTML+SVG рендер графиков и редакционных иллюстраций без внешнего GEMINI_API_KEY"
       ],
-      "update_cmd": null,
-      "url": "https://t.me/kriscochefe",
+      "update_cmd": "curl -fsSL https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.sh | sh",
+      "update_cmd_win": "irm https://raw.githubusercontent.com/kriscokitchen/son-of-orchestrator/main/install.ps1 | iex",
+      "url": "https://github.com/kriscokitchen/son-of-orchestrator",
       "min_compatible": "1.0.0",
       "breaking": false
     },
